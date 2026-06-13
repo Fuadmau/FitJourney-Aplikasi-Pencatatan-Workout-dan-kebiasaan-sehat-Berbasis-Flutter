@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325775648723",
+    "project_id": "fitjourney-13c42",
+    "storage_bucket": "fitjourney-13c42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325775648723:android:3a25fa63365bf3bf397126",
+        "android_client_info": {
+          "package_name": "com.example.fitjourney"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfA_OY7uc18KUXzf9I70AQxaGed0XJv_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
